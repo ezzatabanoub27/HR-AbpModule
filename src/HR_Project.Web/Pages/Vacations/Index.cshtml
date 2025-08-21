@@ -1,0 +1,19 @@
+﻿@page
+@using HR_Project.Localization
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<HR_ProjectResource> L
+
+@model HR_Project.Web.Pages.Vacations.IndexModel
+@section scripts {
+    <abp-script src="/Pages/Vacations/Index.js"></abp-script>
+    
+}
+<abp-card>
+    <abp-card-header>
+        <h2>@L["Vacations"]</h2>
+    </abp-card-header>
+    <abp-card-body>
+        <abp-table striped-rows="true" id="VacationsTable" ></abp-table>
+
+    </abp-card-body>
+</abp-card>

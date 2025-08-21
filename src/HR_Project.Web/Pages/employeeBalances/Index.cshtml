@@ -1,0 +1,28 @@
+﻿@page
+@using HR_Project.Localization
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<HR_ProjectResource> L
+@model HR_Project.Web.Pages.employeeBalances.IndexModel
+
+@section scripts {
+    <abp-script src="/Pages/employeeBalances/Index.js" />
+}
+
+<abp-card>
+    <abp-card-header>
+        <abp-row>
+            <abp-column size-md="_6">
+                <abp-card-title>@L["EmployeeBalances"]</abp-card-title>
+            </abp-column>
+            <abp-column size-md="_6" class="text-end">
+                <abp-button id="RefreshButton"
+                            text="@L["Refresh"].Value"
+                            icon="sync"
+                            button-type="Primary" />
+            </abp-column>
+        </abp-row>
+    </abp-card-header>
+    <abp-card-body>
+        <abp-table striped-rows="true" id="BalancesTable"></abp-table>
+    </abp-card-body>
+</abp-card>

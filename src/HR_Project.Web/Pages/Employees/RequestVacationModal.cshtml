@@ -1,0 +1,22 @@
+﻿@page
+@model HR_Project.Web.Pages.Employees.RequestVacationModalModel
+
+@using HR_Project.Localization
+@using Microsoft.Extensions.Localization
+@using Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.TagHelpers.Modal
+
+@inject IStringLocalizer<HR_ProjectResource> L
+
+@{
+    Layout = null;
+}
+
+<abp-dynamic-form abp-model="Request" asp-page="/Employees/RequestVacationModal">
+    <abp-modal>
+        <abp-modal-header title="@L["New Request"].Value"></abp-modal-header>
+        <abp-modal-body>
+            <abp-form-content />
+        </abp-modal-body>
+        <abp-modal-footer buttons="@(AbpModalButtons.Cancel | AbpModalButtons.Save)"></abp-modal-footer>
+    </abp-modal>
+</abp-dynamic-form>

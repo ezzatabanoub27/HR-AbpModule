@@ -1,0 +1,19 @@
+{
+  "Culture": "en",
+  "Texts": {
+    "AppName": "HR_Project",
+    "Menu:Home": "Home",
+    "LongWelcomeMessage": "Welcome to the application. This is a startup project based on the ABP framework. For more information visit",
+    "Welcome": "Welcome",
+
+    "Approve": "Approve",
+    "Reject": "Reject",
+    "Cancel": "Cancel",
+    "AreYouSureToApprove": "Are you sure you want to approve this request?",
+    "AreYouSureToReject": "Are you sure you want to reject this request?",
+    "AreYouSureToCancel": "Are you sure you want to cancel this request?",
+    "SuccessfullyApproved": "Vacation approved successfully.",
+    "SuccessfullyRejected": "Vacation rejected successfully.",
+    "SuccessfullyCancelled": "Vacation cancelled successfully."
+  }
+}

@@ -1,0 +1,28 @@
+﻿@page
+@using HR_Project.Localization
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<HR_ProjectResource> L
+
+@model HR_Project.Web.Pages.Employees.IndexModel
+@section scripts{
+    <abp-script src="/Pages/Employees/Index.js"></abp-script>
+}
+<abp-card>
+    <abp-card-header>
+        <abp-row>
+            <abp-column size-md="_6">
+                <abp-card-title>@L["Employees"]</abp-card-title>
+            </abp-column>
+            <abp-column size-md="_6" class="text-end">
+                <abp-button id="NewEmployeeButton"
+                            text="@L["New Employee"].Value"
+                            icon="plus"
+                            button-type="Primary" />
+
+            </abp-column>
+        </abp-row>
+    </abp-card-header>
+    <abp-card-body>
+        <abp-table striped-rows="true" id="EmployeesTable"></abp-table>
+    </abp-card-body>
+</abp-card>

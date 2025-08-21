@@ -1,0 +1,105 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.2.3",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.2.3",
+      "isInstalled": true
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.2.3",
+      "isInstalled": true
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.2.3",
+      "isInstalled": true
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.2.3",
+      "isInstalled": true
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.2.3",
+      "isInstalled": true
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.2.3",
+      "isInstalled": true
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.2.3",
+      "isInstalled": true
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "HR_Project.Application": {
+      "path": "src/HR_Project.Application/HR_Project.Application.abppkg",
+      "folder": "src"
+    },
+    "HR_Project.Application.Tests": {
+      "path": "test/HR_Project.Application.Tests/HR_Project.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "HR_Project.Domain.Shared": {
+      "path": "src/HR_Project.Domain.Shared/HR_Project.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "HR_Project.Application.Contracts": {
+      "path": "src/HR_Project.Application.Contracts/HR_Project.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "HR_Project.HttpApi": {
+      "path": "src/HR_Project.HttpApi/HR_Project.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "HR_Project.HttpApi.Client": {
+      "path": "src/HR_Project.HttpApi.Client/HR_Project.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "HR_Project.Web": {
+      "path": "src/HR_Project.Web/HR_Project.Web.abppkg",
+      "folder": "src"
+    },
+    "HR_Project.Web.Tests": {
+      "path": "test/HR_Project.Web.Tests/HR_Project.Web.Tests.abppkg",
+      "folder": "test"
+    },
+    "HR_Project.EntityFrameworkCore.Tests": {
+      "path": "test/HR_Project.EntityFrameworkCore.Tests/HR_Project.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "HR_Project.EntityFrameworkCore": {
+      "path": "src/HR_Project.EntityFrameworkCore/HR_Project.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "HR_Project.TestBase": {
+      "path": "test/HR_Project.TestBase/HR_Project.TestBase.abppkg",
+      "folder": "test"
+    },
+    "HR_Project.Domain.Tests": {
+      "path": "test/HR_Project.Domain.Tests/HR_Project.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "HR_Project.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/HR_Project.HttpApi.Client.ConsoleTestApp/HR_Project.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "HR_Project.DbMigrator": {
+      "path": "src/HR_Project.DbMigrator/HR_Project.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "HR_Project.Domain": {
+      "path": "src/HR_Project.Domain/HR_Project.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}
